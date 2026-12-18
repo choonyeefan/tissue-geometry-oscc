@@ -100,6 +100,17 @@ copying:
 `gjic_lattice.Lattice` as unbound methods rather than restating the ten-node rules, so
 the published rule set cannot diverge here.
 
+## Licence
+
+Code (`src/`, `netlogo/JunctionalRescue.nlogox`): MIT, see `LICENSE`.
+
+Result tables, contact graphs, BehaviorSpace output and figures: CC BY 4.0, see
+`LICENSE-DATA.md`, which also carries the attribution string.
+
+`src/convergence_model.py` and `src/gjic_lattice.py` are the exception: they are verbatim
+copies of a reference implementation written for a separate publication, their copyright
+rests with its authors, and that publication is the source of record for them.
+
 ## Caveats
 
 No parameter here is measured in oral submucous fibrosis. The model carries no time
