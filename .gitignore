@@ -1,0 +1,29 @@
+# Manuscript and its reference PDFs are not distributed here
+manuscript/
+
+# Build artefacts of the Mendeley deposit
+mendeley_deposit/
+*.zip
+
+# Narrative report, kept out of the public repository
+REPORT_tissue_geometry.md
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# Apple Numbers working copies
+*.numbers
